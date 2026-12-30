@@ -47,6 +47,7 @@ Run each answer with `con.sql("""...""").show()`.
 ```sql
 
 ```
+answer
 
 ## Q2. How do members and casual riders differ in trip length?
 
